@@ -83,7 +83,7 @@ curl -X POST "[https://api.github.com/repos/YOUR_USERNAME/YOUR_REPO_NAME/actions
 ```
 
    * Replace `YOUR_USERNAME` with your GitHub username.
-   * Replace `YOUR_REPO_NAME` with the repo name from Step 1 (example: `mess-bot`).
+   * Replace `YOUR_REPO_NAME` with the repo name from Step 1 (example: `mess-feedback-cron`).
    * Replace `YOUR_TOKEN` with the `github_pat_...` key you copied in Step 4 *(keep one space after `Bearer`)*.
 5. Click **Import**—this fills in all the technical settings automatically.
 6. Now on the **`COMMON`** tab, set:
