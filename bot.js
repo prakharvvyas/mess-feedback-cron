@@ -13,7 +13,7 @@ const DAILY_RATINGS = {
     Wednesday: { Breakfast: 3, Lunch: 3, 'Evening Snacks': 3, Dinner: 3 },
     Thursday:  { Breakfast: 4, Lunch: 4, 'Evening Snacks': 4, Dinner: 4 },
     Friday:    { Breakfast: 3, Lunch: 3, 'Evening Snacks': 3, Dinner: 3 },
-    Saturday:  { Breakfast: 3, Lunch: 3, 'Evening Snacks': 3, Dinner: 3 },
+    Saturday:  { Breakfast: 3, Lunch: 1, 'Evening Snacks': 3, Dinner: 3 },
     Sunday:    { Breakfast: 5, Lunch: 5, 'Evening Snacks': 5, Dinner: 5 }
 };
 
